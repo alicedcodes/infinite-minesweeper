@@ -24,4 +24,5 @@ body {
 
 #reset-button {
   position: absolute;
+  right: 0;
 }
