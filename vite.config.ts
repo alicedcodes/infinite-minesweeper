@@ -26,9 +26,9 @@ export default defineConfig({
         name: "Infinite Minesweeper",
         short_name: "Minesweeper",
         description: "A modern, infinitely playable game of Minesweeper with no ads.",
-        display: "standalone",
+        display: "fullscreen",
         orientation: "any",
-        theme_color: "2e2e2e",
+        theme_color: "#161616",
         icons: [
           {
             src: "pwa-64x64.png",
