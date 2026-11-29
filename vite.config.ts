@@ -17,7 +17,7 @@ export default defineConfig({
     },
     options: { typeAware: true, typeCheck: true },
   },
-  base: "/infinite-minesweeper-x/",
+  base: "/infinite-minesweeper/",
   plugins: lazyPlugins(() => [
     VitePWA({
       registerType: "autoUpdate",
