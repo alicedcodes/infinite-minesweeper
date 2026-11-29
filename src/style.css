@@ -8,6 +8,7 @@
 
 :root {
   font-family: Arial, Helvetica, sans-serif, "Noto Emoji Variable";
+  background-color: #161616;
 }
 
 body {
@@ -25,5 +26,5 @@ body {
 #reset-button {
   position: absolute;
   right: 0;
-  margin-top: env(safe-area-inset-top, 0px);
+  top: env(safe-area-inset-top, 0px);
 }
