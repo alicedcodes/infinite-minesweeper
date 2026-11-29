@@ -28,6 +28,7 @@ export default defineConfig({
         description: "A modern, infinitely playable game of Minesweeper with no ads.",
         display: "fullscreen",
         orientation: "any",
+        background_color: "#161616",
         theme_color: "#161616",
         icons: [
           {
