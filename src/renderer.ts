@@ -301,7 +301,8 @@ export function createRenderer(canvas: HTMLCanvasElement, camera: Camera) {
     dpr = window.devicePixelRatio || 1;
     canvas.width = Math.round(width * dpr);
     canvas.height = Math.round(height * dpr);
-    requestDraw();
+    // requestDraw();
+    draw();
   };
 
   return { resize, requestDraw, getTile, setTile, loadChunk, takeDirty, reset };
